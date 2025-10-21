@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+input::placeholder{
+    color: rgba(255, 0, 0, 0.658);
+    opacity: 3;
+}
+input{
+    color:bisque
+}
